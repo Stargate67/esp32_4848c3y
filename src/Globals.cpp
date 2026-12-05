@@ -113,11 +113,11 @@ void DisplayAlarms(const uint16_t MBAlarm){
             "8 Fuite d eau probable ",
             "9 Temp. Ext > Temp. Fermer les volets! ",
             "10 Temp. Ext < Temp. Salon. Ouvrir les fenetres! ",
-            "Alarme Bit 11 ",
-            "Alarme Bit 12 ",
-            "Alarme Bit 13 ",
-            "Alarme Bit 14 ",
-            "Alarme Bit 15 ",
+            "11 PORTE DE GARAGE 2 OUVERTE ",
+            "12 Alarme Bit 12 ",
+            "13 Alarme Bit 13 ",
+            "14 Alarme Bit 14 ",
+            "15 Alarme Bit 15 ",
         };
 
         sMessage = "";
